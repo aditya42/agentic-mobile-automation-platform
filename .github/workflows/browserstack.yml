@@ -1,0 +1,42 @@
+name: BrowserStack real device tests
+on:
+  workflow_dispatch:
+    inputs:
+      goal:
+        description: 'Approved scenario ID or all'
+        default: all
+        type: string
+      platform:
+        type: choice
+        options: [android, ios]
+        default: android
+permissions:
+  contents: read
+jobs:
+  real-device:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment: browserstack
+    env:
+      BROWSERSTACK_USERNAME: ${{ secrets.BROWSERSTACK_USERNAME }}
+      BROWSERSTACK_ACCESS_KEY: ${{ secrets.BROWSERSTACK_ACCESS_KEY }}
+      BROWSERSTACK_APP: ${{ inputs.platform == 'ios' && secrets.BROWSERSTACK_IOS_APP || secrets.BROWSERSTACK_APP }}
+      APP_BUNDLE_ID: ${{ inputs.platform == 'ios' && vars.IOS_BUNDLE_ID || 'com.example.mobilequality' }}
+      DEVICE_NAME: ${{ inputs.platform == 'ios' && 'iPhone 15' || 'Google Pixel 8' }}
+      GOAL: ${{ inputs.goal }}
+      PLATFORM: ${{ inputs.platform }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --prefix mobile
+      - run: python -m agent --mode cloud --allow-cloud --goal "$GOAL" --platform "$PLATFORM"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browserstack-report
+          path: runs/

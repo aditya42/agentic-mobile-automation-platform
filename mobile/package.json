@@ -1,0 +1,6 @@
+{
+  "name": "mobilewright-execution-bridge", "version": "0.1.0", "private": true,
+  "engines": {"node": ">=22.12.0"},
+  "scripts": {"test":"mobilewright test", "typecheck":"tsc --noEmit"},
+  "devDependencies": {"mobilewright":"0.0.55", "@mobilewright/test":"0.0.55", "@browserstack/mobilewright":"0.1.1", "typescript":"^5.9.3", "@types/node":"^22.0.0"}
+}

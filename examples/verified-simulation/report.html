@@ -1,0 +1,226 @@
+<!doctype html><html><meta charset="utf-8"><title>Mobile quality report</title><style>body{font:16px system-ui;margin:40px;color:#172638}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccd;padding:10px;text-align:left}pre{white-space:pre-wrap;background:#eef2f6;padding:18px}</style><h1>Agentic mobile quality report</h1><p>Mode: sim | Run: 5b7b34a81193</p><p>{&#x27;total&#x27;: 4, &#x27;passed&#x27;: 4, &#x27;failed&#x27;: 0, &#x27;errors&#x27;: 0, &#x27;pass_rate&#x27;: 100.0, &#x27;retried_scenarios&#x27;: 0, &#x27;locator_recoveries&#x27;: 0}</p><table><tr><th>Scenario</th><th>Status</th><th>Category</th><th>Attempts</th><th>Locator recoveries</th><th>Recommendation</th></tr><tr><td>valid_login</td><td>passed</td><td>NONE</td><td>1</td><td>0</td><td>No action required</td></tr><tr><td>invalid_login</td><td>passed</td><td>NONE</td><td>1</td><td>0</td><td>No action required</td></tr><tr><td>empty_login</td><td>passed</td><td>NONE</td><td>1</td><td>0</td><td>No action required</td></tr><tr><td>add_to_cart</td><td>passed</td><td>NONE</td><td>1</td><td>0</td><td>No action required</td></tr></table><details><summary>Execution evidence and decisions</summary><pre>{
+  &quot;run_id&quot;: &quot;5b7b34a81193&quot;,
+  &quot;mode&quot;: &quot;sim&quot;,
+  &quot;platform&quot;: &quot;android&quot;,
+  &quot;provider&quot;: &quot;rules&quot;,
+  &quot;selected_scenarios&quot;: [
+    &quot;valid_login&quot;,
+    &quot;invalid_login&quot;,
+    &quot;empty_login&quot;,
+    &quot;add_to_cart&quot;
+  ],
+  &quot;metrics&quot;: {
+    &quot;total&quot;: 4,
+    &quot;passed&quot;: 4,
+    &quot;failed&quot;: 0,
+    &quot;errors&quot;: 0,
+    &quot;pass_rate&quot;: 100.0,
+    &quot;retried_scenarios&quot;: 0,
+    &quot;locator_recoveries&quot;: 0
+  },
+  &quot;results&quot;: [
+    {
+      &quot;id&quot;: &quot;valid_login&quot;,
+      &quot;status&quot;: &quot;passed&quot;,
+      &quot;category&quot;: &quot;NONE&quot;,
+      &quot;message&quot;: &quot;&quot;,
+      &quot;attempt_count&quot;: 1,
+      &quot;recoveries&quot;: 0,
+      &quot;recommendation&quot;: &quot;No action required&quot;,
+      &quot;decisions&quot;: [
+        &quot;Stop: terminal result or retry budget exhausted&quot;
+      ],
+      &quot;attempts&quot;: [
+        {
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;category&quot;: &quot;NONE&quot;,
+          &quot;events&quot;: [
+            {
+              &quot;index&quot;: 0,
+              &quot;action&quot;: &quot;fill&quot;,
+              &quot;target&quot;: &quot;username&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 1,
+              &quot;action&quot;: &quot;fill&quot;,
+              &quot;target&quot;: &quot;password&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 2,
+              &quot;action&quot;: &quot;tap&quot;,
+              &quot;target&quot;: &quot;login&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 3,
+              &quot;action&quot;: &quot;assert_visible&quot;,
+              &quot;target&quot;: &quot;home&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            }
+          ],
+          &quot;message&quot;: &quot;&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;invalid_login&quot;,
+      &quot;status&quot;: &quot;passed&quot;,
+      &quot;category&quot;: &quot;NONE&quot;,
+      &quot;message&quot;: &quot;&quot;,
+      &quot;attempt_count&quot;: 1,
+      &quot;recoveries&quot;: 0,
+      &quot;recommendation&quot;: &quot;No action required&quot;,
+      &quot;decisions&quot;: [
+        &quot;Stop: terminal result or retry budget exhausted&quot;
+      ],
+      &quot;attempts&quot;: [
+        {
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;category&quot;: &quot;NONE&quot;,
+          &quot;events&quot;: [
+            {
+              &quot;index&quot;: 0,
+              &quot;action&quot;: &quot;fill&quot;,
+              &quot;target&quot;: &quot;username&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 1,
+              &quot;action&quot;: &quot;fill&quot;,
+              &quot;target&quot;: &quot;password&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 2,
+              &quot;action&quot;: &quot;tap&quot;,
+              &quot;target&quot;: &quot;login&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 3,
+              &quot;action&quot;: &quot;assert_visible&quot;,
+              &quot;target&quot;: &quot;invalid&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            }
+          ],
+          &quot;message&quot;: &quot;&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;empty_login&quot;,
+      &quot;status&quot;: &quot;passed&quot;,
+      &quot;category&quot;: &quot;NONE&quot;,
+      &quot;message&quot;: &quot;&quot;,
+      &quot;attempt_count&quot;: 1,
+      &quot;recoveries&quot;: 0,
+      &quot;recommendation&quot;: &quot;No action required&quot;,
+      &quot;decisions&quot;: [
+        &quot;Stop: terminal result or retry budget exhausted&quot;
+      ],
+      &quot;attempts&quot;: [
+        {
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;category&quot;: &quot;NONE&quot;,
+          &quot;events&quot;: [
+            {
+              &quot;index&quot;: 0,
+              &quot;action&quot;: &quot;tap&quot;,
+              &quot;target&quot;: &quot;login&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 1,
+              &quot;action&quot;: &quot;assert_visible&quot;,
+              &quot;target&quot;: &quot;empty&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            }
+          ],
+          &quot;message&quot;: &quot;&quot;
+        }
+      ]
+    },
+    {
+      &quot;id&quot;: &quot;add_to_cart&quot;,
+      &quot;status&quot;: &quot;passed&quot;,
+      &quot;category&quot;: &quot;NONE&quot;,
+      &quot;message&quot;: &quot;&quot;,
+      &quot;attempt_count&quot;: 1,
+      &quot;recoveries&quot;: 0,
+      &quot;recommendation&quot;: &quot;No action required&quot;,
+      &quot;decisions&quot;: [
+        &quot;Stop: terminal result or retry budget exhausted&quot;
+      ],
+      &quot;attempts&quot;: [
+        {
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;category&quot;: &quot;NONE&quot;,
+          &quot;events&quot;: [
+            {
+              &quot;index&quot;: 0,
+              &quot;action&quot;: &quot;fill&quot;,
+              &quot;target&quot;: &quot;username&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 1,
+              &quot;action&quot;: &quot;fill&quot;,
+              &quot;target&quot;: &quot;password&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 2,
+              &quot;action&quot;: &quot;tap&quot;,
+              &quot;target&quot;: &quot;login&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 3,
+              &quot;action&quot;: &quot;assert_visible&quot;,
+              &quot;target&quot;: &quot;home&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 4,
+              &quot;action&quot;: &quot;tap&quot;,
+              &quot;target&quot;: &quot;catalog&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 5,
+              &quot;action&quot;: &quot;tap&quot;,
+              &quot;target&quot;: &quot;product&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            },
+            {
+              &quot;index&quot;: 6,
+              &quot;action&quot;: &quot;assert_visible&quot;,
+              &quot;target&quot;: &quot;cart&quot;,
+              &quot;status&quot;: &quot;passed&quot;,
+              &quot;recovered&quot;: false
+            }
+          ],
+          &quot;message&quot;: &quot;&quot;
+        }
+      ]
+    }
+  ]
+}</pre></details></html>

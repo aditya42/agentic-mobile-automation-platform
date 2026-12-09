@@ -1,0 +1,226 @@
+{
+  "run_id": "5b7b34a81193",
+  "mode": "sim",
+  "platform": "android",
+  "provider": "rules",
+  "selected_scenarios": [
+    "valid_login",
+    "invalid_login",
+    "empty_login",
+    "add_to_cart"
+  ],
+  "metrics": {
+    "total": 4,
+    "passed": 4,
+    "failed": 0,
+    "errors": 0,
+    "pass_rate": 100.0,
+    "retried_scenarios": 0,
+    "locator_recoveries": 0
+  },
+  "results": [
+    {
+      "id": "valid_login",
+      "status": "passed",
+      "category": "NONE",
+      "message": "",
+      "attempt_count": 1,
+      "recoveries": 0,
+      "recommendation": "No action required",
+      "decisions": [
+        "Stop: terminal result or retry budget exhausted"
+      ],
+      "attempts": [
+        {
+          "status": "passed",
+          "category": "NONE",
+          "events": [
+            {
+              "index": 0,
+              "action": "fill",
+              "target": "username",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 1,
+              "action": "fill",
+              "target": "password",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 2,
+              "action": "tap",
+              "target": "login",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 3,
+              "action": "assert_visible",
+              "target": "home",
+              "status": "passed",
+              "recovered": false
+            }
+          ],
+          "message": ""
+        }
+      ]
+    },
+    {
+      "id": "invalid_login",
+      "status": "passed",
+      "category": "NONE",
+      "message": "",
+      "attempt_count": 1,
+      "recoveries": 0,
+      "recommendation": "No action required",
+      "decisions": [
+        "Stop: terminal result or retry budget exhausted"
+      ],
+      "attempts": [
+        {
+          "status": "passed",
+          "category": "NONE",
+          "events": [
+            {
+              "index": 0,
+              "action": "fill",
+              "target": "username",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 1,
+              "action": "fill",
+              "target": "password",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 2,
+              "action": "tap",
+              "target": "login",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 3,
+              "action": "assert_visible",
+              "target": "invalid",
+              "status": "passed",
+              "recovered": false
+            }
+          ],
+          "message": ""
+        }
+      ]
+    },
+    {
+      "id": "empty_login",
+      "status": "passed",
+      "category": "NONE",
+      "message": "",
+      "attempt_count": 1,
+      "recoveries": 0,
+      "recommendation": "No action required",
+      "decisions": [
+        "Stop: terminal result or retry budget exhausted"
+      ],
+      "attempts": [
+        {
+          "status": "passed",
+          "category": "NONE",
+          "events": [
+            {
+              "index": 0,
+              "action": "tap",
+              "target": "login",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 1,
+              "action": "assert_visible",
+              "target": "empty",
+              "status": "passed",
+              "recovered": false
+            }
+          ],
+          "message": ""
+        }
+      ]
+    },
+    {
+      "id": "add_to_cart",
+      "status": "passed",
+      "category": "NONE",
+      "message": "",
+      "attempt_count": 1,
+      "recoveries": 0,
+      "recommendation": "No action required",
+      "decisions": [
+        "Stop: terminal result or retry budget exhausted"
+      ],
+      "attempts": [
+        {
+          "status": "passed",
+          "category": "NONE",
+          "events": [
+            {
+              "index": 0,
+              "action": "fill",
+              "target": "username",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 1,
+              "action": "fill",
+              "target": "password",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 2,
+              "action": "tap",
+              "target": "login",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 3,
+              "action": "assert_visible",
+              "target": "home",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 4,
+              "action": "tap",
+              "target": "catalog",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 5,
+              "action": "tap",
+              "target": "product",
+              "status": "passed",
+              "recovered": false
+            },
+            {
+              "index": 6,
+              "action": "assert_visible",
+              "target": "cart",
+              "status": "passed",
+              "recovered": false
+            }
+          ],
+          "message": ""
+        }
+      ]
+    }
+  ]
+}

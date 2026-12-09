@@ -1,0 +1,20 @@
+{
+  "targets": {
+    "username": {"kind":"testId","value":"com.example.mobilequality:id/username","ios":{"kind":"testId","value":"username"},"fallback":{"kind":"label","value":"Username"}},
+    "password": {"kind":"testId","value":"com.example.mobilequality:id/password","ios":{"kind":"testId","value":"password"},"fallback":{"kind":"label","value":"Password"}},
+    "login": {"kind":"text","value":"Sign in"},
+    "home": {"kind":"text","value":"Welcome"},
+    "invalid": {"kind":"text","value":"Invalid credentials"},
+    "empty": {"kind":"text","value":"Enter username and password"},
+    "catalog": {"kind":"text","value":"Products"},
+    "product": {"kind":"text","value":"Add headphones"},
+    "cart": {"kind":"text","value":"Cart: 1"}
+  },
+  "scenarios": {
+    "valid_login": {"description":"Sign in with valid demo credentials and verify home", "steps":[{"action":"fill","target":"username","data":"valid_user"},{"action":"fill","target":"password","data":"valid_password"},{"action":"tap","target":"login"},{"action":"assert_visible","target":"home"}]},
+    "invalid_login": {"description":"Reject incorrect password", "steps":[{"action":"fill","target":"username","data":"valid_user"},{"action":"fill","target":"password","data":"invalid_password"},{"action":"tap","target":"login"},{"action":"assert_visible","target":"invalid"}]},
+    "empty_login": {"description":"Validate required login fields", "steps":[{"action":"tap","target":"login"},{"action":"assert_visible","target":"empty"}]},
+    "add_to_cart": {"description":"Sign in, open products and add headphones to cart", "steps":[{"action":"fill","target":"username","data":"valid_user"},{"action":"fill","target":"password","data":"valid_password"},{"action":"tap","target":"login"},{"action":"assert_visible","target":"home"},{"action":"tap","target":"catalog"},{"action":"tap","target":"product"},{"action":"assert_visible","target":"cart"}]}
+  },
+  "data": {"valid_user":"demo","valid_password":"demo123","invalid_password":"wrong"}
+}
